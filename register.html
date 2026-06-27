@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EitcheluxENT | Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <!-- Navbar Start-->
+     <nav class="navbar">
+        <div class="navbar-logo">
+            <h1>Eitchelux<span class="tec">ENT</span></h1>
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="crew.html">Crew</a></li>
+        </ul>
+     </nav>
+    <!-- Section Utama -->
+    <div class="register-section">
+        <div class="form-container">
+            <div class="form-header">
+                <h2>JOIN THE CREW</h2>
+                <p>Claim your stage and dominate the floor.</p>
+            </div>
+
+            <form action="#">
+                <!-- Nama -->
+                <div class="input-box">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your full name" required>
+                </div>
+
+                <!-- Input Nomor -->
+                <div class="input-box">
+                    <label>WhatsApp Number</label>
+                    <input type="tel" placeholder="e.g. 08123456789" required>
+                </div>
+
+                <!-- Input Alamat -->
+                <div class="input-box">
+                    <label>Address</label>
+                    <input type="text" placeholder="Enter your current address" required>
+                </div>
+
+                <!-- Input Sosial Media -->
+                <div class="input-box">
+                    <label>Instagram Username</label>
+                    <input type="text" placeholder="e.g. @username" required>
+                </div>
+
+                <!-- Select program -->
+                <div class="input-box">
+                    <label>Select Program</label>
+                    <select required>
+                        <option value="" disabled selected>Choose your class</option>
+                        <option value="kpop">K-Pop Dance Cover</option>
+                        <option value="hiphop">Hip-Hop & Street Dance</option>
+                        <option value="choreo">Choreography Class</option>
+                    </select>
+                </div>
+
+                <!-- Radio Button, level -->
+                <div class="radio-section">
+                    <label class="radio-label">Dance Experience Level</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="level" value="beginner" checked> Beginner</label>
+                        <label><input type="radio" name="level" value="intermediate"> Intermediate</label>
+                        <label><input type="radio" name="level" value="advanced"> Advanced</label>
+                    </div>
+                </div>
+
+                <!-- Submit Button and Home -->
+                <button type="submit" class="btn-submit">SUBMIT REGISTRATION</button>
+                <a href="index.html" class="back-home">Back to Home</a>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
